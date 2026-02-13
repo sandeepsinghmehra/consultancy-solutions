@@ -1,0 +1,22 @@
+{
+  "overviewCards": [
+    { "title": "Monthly Active Users", "value": "18.4k", "delta": "+12.3%" },
+    { "title": "Automation Runs", "value": "142k", "delta": "+21.8%" },
+    { "title": "Avg. Response Time", "value": "1.9s", "delta": "-0.4s" },
+    { "title": "Pipeline Reliability", "value": "99.2%", "delta": "+0.6%" }
+  ],
+  "usageSeries": [
+    { "week": "W1", "usage": 420, "automation": 160 },
+    { "week": "W2", "usage": 560, "automation": 220 },
+    { "week": "W3", "usage": 610, "automation": 250 },
+    { "week": "W4", "usage": 740, "automation": 320 },
+    { "week": "W5", "usage": 790, "automation": 360 },
+    { "week": "W6", "usage": 860, "automation": 390 }
+  ],
+  "automationMetrics": [
+    { "label": "Lead Qualification Accuracy", "value": "94%" },
+    { "label": "Ticket Routing Precision", "value": "91%" },
+    { "label": "Workflow Completion", "value": "87%" },
+    { "label": "Cost Optimization", "value": "32% Savings" }
+  ]
+}

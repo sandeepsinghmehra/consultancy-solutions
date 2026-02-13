@@ -1,0 +1,6 @@
+[
+  { "id": "n_001", "type": "success", "message": "Pilot workspace refresh completed successfully.", "at": "2026-02-10T10:22:00Z" },
+  { "id": "n_002", "type": "info", "message": "Guided walkthrough available for CMS publishing flow.", "at": "2026-02-10T09:05:00Z" },
+  { "id": "n_003", "type": "info", "message": "Analytics report generated for stakeholder review.", "at": "2026-02-10T08:41:00Z" },
+  { "id": "n_004", "type": "warning", "message": "Enterprise feature group is locked in demo mode.", "at": "2026-02-09T16:10:00Z" }
+]

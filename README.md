@@ -1,36 +1,98 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI Consultancy Demo Platform
 
-## Getting Started
+Premium locked client demo system built with Next.js App Router, TypeScript, Tailwind CSS, and shadcn/ui.
 
-First, run the development server:
+## Stack
+
+- Next.js 16 (App Router)
+- TypeScript
+- Tailwind CSS v4
+- shadcn/ui-style components
+- Recharts
+- Framer Motion
+
+## Key Features
+
+- Locked `/demo` portal with middleware route protection.
+- Three access methods:
+  - Demo token
+  - Magic link
+  - OTP email (simulated delivery)
+- Signed cookie sessions with expiry.
+- Read-only demo modules:
+  - Dashboard
+  - Solutions Preview
+  - CMS Demo
+  - Admin Panel Demo
+  - SaaS Workspace Demo
+- Iframe preview engine:
+  - Template switcher
+  - Desktop/tablet/mobile device toggles
+  - Fullscreen preview
+- Guided tour with floating popover, progress, skip, and replay.
+- Mock API layer with seeded datasets and simulated latency.
+- Loading states + skeleton UI for async demo data.
+
+## Demo Auth Environment Variables
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+DEMO_ACCESS_TOKEN=your-shared-demo-token
+DEMO_AUTH_SECRET=your-long-random-signing-secret
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Optional local defaults are used if unset.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Run Locally
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm install
+npm run dev
+```
 
-## Learn More
+Open `http://localhost:3000`.
 
-To learn more about Next.js, take a look at the following resources:
+## Demo Routes
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `GET /demo/access` access portal
+- `POST /api/demo/auth` token auth
+- `POST /api/demo/magic-link` generate magic link
+- `GET /api/demo/claim` claim signed magic link
+- `GET /api/demo/token` demo token URL login
+- `POST /api/demo/otp/send` issue OTP challenge
+- `POST /api/demo/otp/verify` verify OTP and start session
+- `POST /api/demo/logout` end session
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Mock API Routes
 
-## Deploy on Vercel
+- `GET /api/demo/mock`
+- `GET /api/demo/mock/dashboard`
+- `GET /api/demo/mock/solutions`
+- `GET /api/demo/mock/users`
+- `GET /api/demo/mock/projects`
+- `GET /api/demo/mock/orders`
+- `GET /api/demo/mock/analytics`
+- `GET /api/demo/mock/cms-pages`
+- `GET /api/demo/mock/notifications`
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Project Structure
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```text
+src/
+  app/
+    api/demo/*              # demo auth + mock APIs
+    demo/(portal)/*         # protected dashboard modules
+    demo/access             # login access page
+    preview/*               # iframe templates
+  components/
+    demo/*                  # demo shell, charts, dialogs, tour
+    ui/*                    # reusable shadcn-style primitives
+  content/
+    demo-data.ts            # page content + configs
+  lib/
+    demo-auth.ts            # signed session token logic
+    demo-otp-store.ts       # OTP challenge store
+    demo-mock-db.ts         # seeded mock db and latency
+  mock-data/
+    *.json                  # users/projects/orders/analytics/cms/notifications
+middleware.ts               # demo route protection
+```

@@ -1,0 +1,7 @@
+[
+  { "id": "p_001", "name": "Website Template Suite", "status": "In QA", "progress": 78, "owner": "Delivery Team" },
+  { "id": "p_002", "name": "CMS Workspace Demo", "status": "Ready for Review", "progress": 92, "owner": "Content Ops" },
+  { "id": "p_003", "name": "Admin Panel Framework", "status": "In Build", "progress": 63, "owner": "Platform Team" },
+  { "id": "p_004", "name": "SaaS Billing Sandbox", "status": "Planned", "progress": 37, "owner": "Finance Tech" },
+  { "id": "p_005", "name": "AI Routing Engine", "status": "Pilot", "progress": 56, "owner": "Automation Team" }
+]

@@ -1,0 +1,6 @@
+[
+  { "id": "o_001", "solution": "Static Website Conversion Kit", "tier": "Starter", "amount": 1290, "state": "Paid", "createdAt": "2026-01-05" },
+  { "id": "o_002", "solution": "CMS Editorial Workspace", "tier": "Growth", "amount": 3900, "state": "Paid", "createdAt": "2026-01-11" },
+  { "id": "o_003", "solution": "Admin Intelligence Dashboard", "tier": "Growth", "amount": 4800, "state": "Paid", "createdAt": "2026-01-21" },
+  { "id": "o_004", "solution": "SaaS Workspace Starter", "tier": "Enterprise", "amount": 8500, "state": "Pending", "createdAt": "2026-02-02" }
+]

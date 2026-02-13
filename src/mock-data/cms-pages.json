@@ -1,0 +1,6 @@
+[
+  { "id": "cms_001", "slug": "ai-consultancy-launch", "title": "AI-Driven Consultancy Launch", "revision": 12, "state": "Review" },
+  { "id": "cms_002", "slug": "workflow-automation-system", "title": "Workflow Automation Systems", "revision": 8, "state": "Draft" },
+  { "id": "cms_003", "slug": "llm-integration-offers", "title": "LLM Integrations Product Sheet", "revision": 5, "state": "Published" },
+  { "id": "cms_004", "slug": "saas-accelerator-kit", "title": "SaaS Accelerator Kit", "revision": 4, "state": "Compliance" }
+]

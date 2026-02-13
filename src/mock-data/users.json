@@ -1,0 +1,7 @@
+[
+  { "id": "u_001", "name": "Anita Rao", "email": "anita@clientdemo.com", "role": "Admin", "status": "Active" },
+  { "id": "u_002", "name": "Jason Lee", "email": "jason@clientdemo.com", "role": "Editor", "status": "Active" },
+  { "id": "u_003", "name": "Mina Patel", "email": "mina@clientdemo.com", "role": "Analyst", "status": "Invited" },
+  { "id": "u_004", "name": "David Kim", "email": "david@clientdemo.com", "role": "Viewer", "status": "Active" },
+  { "id": "u_005", "name": "Sara Cho", "email": "sara@clientdemo.com", "role": "Finance", "status": "Active" }
+]
